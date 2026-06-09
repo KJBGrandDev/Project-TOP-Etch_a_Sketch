@@ -1,0 +1,24 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#gridContainer{
+    display: inline-flex;
+    flex-direction: column;
+    margin: 0 0 0 30;
+    border: solid 1px darkslategrey;
+}
+
+.grid-div{
+    background-color: transparent;
+
+    transition: background-color 0.8s ease;
+}
+
+.grid-div:hover{
+    transition: background-color 0s;
+}
